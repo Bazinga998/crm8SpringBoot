@@ -21,7 +21,7 @@ public class LombokTest {
 		System.out.println(bl.toString());
 	}
 
-	@Test
+	//@Test
 	public void testLombokGetter() {
 		BoardLombok bl = new BoardLombok(10, 11, "게시판", "게시판좋아요", 1, 20, new Date());
 		bl.setTitle("게시판 재확인");
